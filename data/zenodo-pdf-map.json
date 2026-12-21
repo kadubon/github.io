@@ -1477,7 +1477,9 @@
         "size": 386812,
         "score": 149
       }
-    ]
+    ],
+    "refresh_status": "stale",
+    "refresh_error": "Zenodo API lookup failed after retries: HTTPError"
   },
   "10.5281/zenodo.17784015": {
     "record_id": "17784015",
@@ -1491,7 +1493,9 @@
         "size": 370343,
         "score": 143
       }
-    ]
+    ],
+    "refresh_status": "stale",
+    "refresh_error": "Zenodo API lookup failed after retries: TimeoutError"
   },
   "10.5281/zenodo.17785936": {
     "record_id": "17785936",
@@ -1519,7 +1523,9 @@
         "size": 462239,
         "score": 155
       }
-    ]
+    ],
+    "refresh_status": "stale",
+    "refresh_error": "Zenodo API lookup failed after retries: HTTPError"
   },
   "10.5281/zenodo.17796985": {
     "record_id": "17796985",
@@ -1533,7 +1539,9 @@
         "size": 407364,
         "score": 143
       }
-    ]
+    ],
+    "refresh_status": "stale",
+    "refresh_error": "Zenodo API lookup failed after retries: HTTPError"
   },
   "10.5281/zenodo.17802093": {
     "record_id": "17802093",
@@ -1547,7 +1555,9 @@
         "size": 329082,
         "score": 149
       }
-    ]
+    ],
+    "refresh_status": "stale",
+    "refresh_error": "Zenodo API lookup failed after retries: HTTPError"
   },
   "10.5281/zenodo.17824189": {
     "record_id": "17824189",
@@ -1743,7 +1753,9 @@
         "size": 320228,
         "score": 149
       }
-    ]
+    ],
+    "refresh_status": "stale",
+    "refresh_error": "Zenodo API lookup failed after retries: HTTPError"
   },
   "10.5281/zenodo.17910728": {
     "record_id": "17910728",
